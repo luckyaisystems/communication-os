@@ -1,244 +1,188 @@
-# How to Use the Communication OS
+# The Communication OS
 
-**It's not what you say. It's how you say it. And when you say it.**
+**Version 2.0 — Translation Layer Release**
 
-The Communication OS is not a prompt.  
-It is a workflow for producing clear, stable, context‑aligned communication across any AI system or human interaction.
+A repeatable workflow for producing clear, stable, context-aligned communication across any AI system or human interaction.
 
-This page explains how to use the Communication OS in a way that is simple, repeatable, and aligned with real‑world communication needs.
+> It's not what you say. It's how you say it. And when you say it.
 
----
-
-# Philosophy
-
-Communication is not optimized by finding the perfect sentence.
-
-It is improved through a repeatable process of:
-
-- understanding context  
-- clarifying intent  
-- refining delivery  
-- observing outcomes  
-- improving future communication  
-
-The Communication OS exists to make this process deliberate rather than accidental.
+The Communication OS is not a prompt. It is a workflow for producing clear, stable, context-aligned communication — deliberately, rather than accidentally.
 
 ---
 
-# Communication OS Workflow
+## Philosophy
 
-**The workflow is sequential. Avoid skipping directly to refinement before first capturing the original thought and clarifying the intended outcome.**
+Communication is not optimized by finding the perfect sentence. It is improved through a repeatable process of:
 
-Every interaction follows five stages.
+- understanding context
+- clarifying intent
+- refining delivery
+- translating for the audience
+- observing outcomes
+- improving future communication
 
-## 1. Capture
+## Core Principle
 
-Write naturally.  
-Do not optimize.  
-Provide the raw thought exactly as it exists.
+**Do not simplify the idea. Simplify the expression of the idea.**
 
-**Think of this like drafting before editing. Capture the idea first; refinement comes later.**
-
-Example:  
-“Here is the raw input. Do not optimize yet.”
+Complexity should be earned by necessity, not added by default. If a message can achieve the same outcome with greater clarity, clarity takes precedence. The objective is not to sound impressive or published or engineered — it is to be understood on the first read, without losing accuracy.
 
 ---
 
-## 2. Clarify
+## The Workflow
 
-Define the objective.
+The workflow is sequential. Do not skip to refinement before capturing the original thought and clarifying the intended outcome.
 
-What should this communication accomplish?
+### 1. Capture
 
-Examples:
+Write naturally. Do not optimize. Provide the raw thought exactly as it exists — draft before editing.
 
-- inform  
-- request  
-- persuade  
-- stabilize cadence  
-- maintain persona  
-- reduce drift  
+```
+"Here is the raw input. Do not optimize yet."
+```
+
+### 2. Clarify
+
+Define the objective. What should this communication accomplish?
+
+Examples: inform, request, persuade, stabilize cadence, maintain persona, reduce drift.
 
 Clarity prevents the AI from guessing your intent.
 
----
+### 3. Refine
 
-## 3. Refine
+Apply the refinement dials:
 
-Apply the Communication OS principles:
+| Dial | Question |
+|---|---|
+| Context | What environment is this message entering? |
+| Timing | Why now? |
+| Persona | Who are you in this interaction? |
+| Cadence | What pace maintains stability? |
+| Simplicity | What can be removed without losing meaning? |
 
-- **Context** — what environment or situation is this message entering?  
-- **Timing** — why now?  
-- **Persona** — who are you in this interaction?  
-- **Cadence** — what pace maintains stability?  
-- **Simplicity** — what can be removed without losing meaning?  
+```
+"Apply Sensory Anchoring, Persona Consistency, and Cadence Discipline."
+```
 
-This is where modular refinement happens.
+### 4. Translate
 
-Example:  
-“Apply Sensory Anchoring, Persona Consistency, and Cadence Discipline.”
+Before refinement is considered complete, convert the information into language appropriate for the audience. Ask:
 
----
+- Can this be said more simply?
+- Is this phrased for understanding or for appearance?
+- Would the intended reader understand it on the first read?
+- Is complexity being added without adding value?
+- Does it sound like a knowledgeable person explaining an idea — or a report generator producing text?
 
-## 4. Evaluate
+Test case: "Liquid cooling circulates fluid much closer to the heat source, since water's heat capacity is thousands of times greater than air's" becomes "Liquid cooling works better because water absorbs much more heat than air." Same fact, same meaning, less friction, higher understanding.
 
-Ask:
+### 5. Evaluate
 
-- **Does this sound authentic?**  
-- **Does it fit the audience?**  
-- **Does it create unnecessary complexity?**  
-- **Does it encourage continued conversation?**  
-- **Is the cadence stable?**  
-- **Is the persona consistent?**  
+Run both layers:
+
+**Standard checks:**
+
+- Does this sound authentic?
+- Does it fit the audience?
+- Does it create unnecessary complexity?
+- Does it encourage continued conversation?
+- Is the cadence stable? Is the persona consistent?
+
+**Human Comprehension Check:**
+
+- Could this be understood after one reading?
+- Does the language match the audience's knowledge level?
+- Is any sentence trying to sound smarter than necessary?
+- Has unnecessary abstraction been removed?
+- Would the message remain accurate if written in simpler words?
 
 If drift is detected:
 
-“Re‑run the refinement with increased Cadence Discipline.”
+```
+"Re-run the refinement with increased Cadence Discipline."
+"If the Human Comprehension Check fails, re-run with increased Simplicity and Audience Alignment."
+```
+
+### 6. Deploy & Observe
+
+Use the communication. Observe the result. Refine future communication using real-world feedback. This closes the loop and turns communication into an iterative process.
 
 ---
 
-## 5. Deploy & Observe
+## Advanced Usage (Optional Runtime Mode)
 
-Use the communication.  
-Observe the result.  
-Refine future communication using real‑world feedback.
+For full-control deployments, initialize the environment explicitly:
 
-This closes the loop and turns communication into an iterative process rather than a one‑time action.
-
----
-
-# Advanced Usage (Optional)
-
-For users who want deeper control, the Communication OS can still be deployed as a full runtime environment.
-
-## Initialize the Environment
-
-Paste your Communication OS Architecture Framework into a new chat and say:
-
-“You are now operating inside the Communication OS. Load all principles, modules, and evaluation criteria.”
-
----
-
-## Provide Raw Input
-
-Give the AI the unrefined message.
-
-“Here is the raw input. Do not optimize yet.”
-
----
-
-## Command a Modular Rewrite
-
-Specify which modules to activate.
-
-“Apply the Refinement Layer — Sensory Anchoring, Persona Consistency, Cadence Discipline.”
-
-This forces the AI to:
-
-- anchor the message in sensory detail  
-- maintain persona stability  
-- avoid drift  
-- follow cadence discipline  
-
----
-
-## Run the Evaluation Layer
-
-If the output drifts:
-
-“The previous output had high Context Drift. Increase Cadence Discipline and remove emotional projection.”
-
-The AI will:
-
-- re‑compile  
-- adjust weights  
-- re‑apply modules  
-- produce a corrected output  
-
----
-
-## Iterate Until Stable
-
-If the output still isn’t aligned:
-
-“Increase strictness on lane continuity. Reduce abstraction.”
-
-Each iteration improves:
-
-- cadence  
-- structure  
-- persona consistency  
-- context stability  
-
----
-
-# Model‑Agnostic Deployment
-
-Once initialized, the Communication OS works across:
-
-- GPT‑4o  
-- Claude  
-- Gemini  
-- Perplexity  
-- Local LLMs  
-- Multi‑agent pipelines  
-- GitHub workflows  
-- Documentation systems  
-
-The OS is model‑agnostic.
-
----
-
-# Recommended Invocation Template
-
-Start a new AI session with:
-
-“You are now operating inside the Communication OS.
+```
+"You are now operating inside the Communication OS.
 
 Load:
-- Principles  
-- Methods  
-- Framework  
-- Modules  
-- Compiler Architecture  
-- Evaluation Layer  
+- Principles
+- Methods
+- Framework
+- Modules
+- Compiler Architecture
+- Evaluation Layer
 
-I will provide raw input next. Do not optimize until instructed.”
-
-Then:
-
-“Apply the Refinement Layer using:
-- Sensory Anchoring  
-- Persona Consistency  
-- Cadence Discipline  
-
-Produce a structured output aligned with a high‑value urban cadence.”
+I will provide raw input next. Do not optimize until instructed."
+```
 
 Then:
 
-“Evaluate the output using:
-- Context Drift  
-- Lane Continuity  
-- Structural Modularity  
+```
+"Apply the Refinement Layer using:
+- Sensory Anchoring
+- Persona Consistency
+- Cadence Discipline
+- Translation Layer
 
-If drift is detected, re‑run the compiler with increased Cadence Discipline.”
+Produce a structured output aligned with a high-value urban cadence."
+```
+
+Then evaluate:
+
+```
+"Evaluate the output using:
+- Context Drift
+- Lane Continuity
+- Structural Modularity
+- Human Comprehension Check
+
+If drift is detected, re-run the compiler with increased Cadence Discipline and reduced abstraction."
+```
+
+Each iteration improves cadence, structure, persona consistency, context stability, and audience comprehension.
+
+## Model-Agnostic Deployment
+
+Once initialized, the Communication OS works across GPT-4o, Claude, Gemini, Perplexity, local LLMs, multi-agent pipelines, GitHub workflows, and documentation systems. The OS is model-agnostic.
 
 ---
 
-# What Success Looks Like
+## What Success Looks Like
 
-The Communication OS is working when communication becomes more intentional rather than more complicated.
+The Communication OS is working when communication becomes more intentional rather than more complicated. You should notice that you:
 
-You should notice that you:
+- think before reacting
+- write with greater clarity
+- adapt naturally to different audiences
+- spend less time rewriting messages
+- create fewer misunderstandings
+- improve through feedback rather than guesswork
 
-- think before reacting  
-- write with greater clarity  
-- adapt naturally to different audiences  
-- spend less time rewriting messages  
-- create fewer misunderstandings  
-- improve through feedback rather than guesswork  
+The objective is not to sound impressive. The objective is to translate information into the simplest form that preserves its full meaning — consistently, in service of the intended outcome.
 
-The objective is not to sound impressive.  
-The objective is to communicate in a way that consistently helps you achieve the intended outcome.
+When the workflow becomes second nature, the OS has done its job.
 
-When the workflow becomes second nature, the Communication OS has done its job.
+---
+
+## Changelog
+
+**v2.0**
+- Added the **Translation Layer** as Stage 4 (formerly an informal habit, now an explicit stage).
+- Added the **Human Comprehension Check** to the Evaluation Layer.
+- Elevated **"Complexity should be earned by necessity, not added by default"** to Core Principle.
+
+**v1.0**
+- Initial five-stage workflow: Capture → Clarify → Refine → Evaluate → Deploy.
